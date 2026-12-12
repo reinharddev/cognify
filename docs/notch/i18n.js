@@ -188,11 +188,11 @@ window.I18N = (() => {
     'sp.sec': '<b>Security</b>Mac: signed and notarized by Apple, so the app opens without warnings. Windows: not signed yet, so a SmartScreen warning appears.',
     'sp.upd': '<b>Updates</b>Mac: automatic through Sparkle, installed while the notch is not in use. Windows: automatic too, installed while the notch is not in use.',
     'sp.win': '<b>Windows (Beta)</b>Only tested on one Windows 11 laptop so far. Dragging files to the Tray and voice notes are not available on Windows yet.',
-    'sp.lic': '<b>License</b>AGPL-3.0. The source code is open on GitHub.',
+    'sp.lic': '<b>License</b>Released versions are licensed under AGPL-3.0.',
 
     // Tanya jawab
     'q.title': 'Questions and answers',
-    'q.1': '<summary>Is Cognify Notch free?</summary><p>Yes. Cognify Notch is free, open source, with no account and no ads.</p>',
+    'q.1': '<summary>Is Cognify Notch free?</summary><p>Yes. Cognify Notch is free, with no account and no ads.</p>',
     'q.2': '<summary>My screen has no notch. Can I still use it?</summary><p>Yes. On Macs without a notch, on external displays, and on Windows, the notch appears as a small panel at the top center of the screen. On Mac, you can choose the screen in Settings.</p>',
     'q.3': '<summary>Why does the song I am playing not show up?</summary><p>Since macOS 15.4, Apple only lets its own programs read what is playing. Cognify Notch uses the same method as Boring Notch to keep reading it. If Apple closes that path, the music section is hidden and every other feature keeps working. On Windows, songs are read from the Windows media controls, so Spotify, browsers, and other players that show up there are picked up too.</p>',
     'q.4': '<summary>Why does a song have no lyrics?</summary><p>Lyrics come from LRCLIB, a free lyrics library built by its community. Popular songs are almost always there, but some local or new songs may not be yet.</p>',
@@ -229,11 +229,11 @@ window.I18N = (() => {
   const META = {
     id: {
       title: 'Cognify Notch: notch dengan isi untuk Mac dan Windows',
-      description: 'Notch untuk Mac dan Windows: lagu, lirik tersinkron, agenda, timer belajar, catatan, clipboard, dan file di satu panel. Gratis, open source, tanpa akun.',
+      description: 'Notch untuk Mac dan Windows: lagu, lirik tersinkron, agenda, timer belajar, catatan, clipboard, dan file di satu panel. Gratis, tanpa akun.',
     },
     en: {
       title: 'Cognify Notch: a notch with something in it, for Mac and Windows',
-      description: 'A notch for Mac and Windows: music, synced lyrics, agenda, study timers, notes, clipboard, and files in one panel. Free, open source, no account.',
+      description: 'A notch for Mac and Windows: music, synced lyrics, agenda, study timers, notes, clipboard, and files in one panel. Free, no account.',
     },
   };
 

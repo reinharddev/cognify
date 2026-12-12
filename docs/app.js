@@ -15,7 +15,7 @@
     },
     en: {
       title: 'Cognify: offline notes, whiteboards, tables, a calendar, and study tools',
-      desc: 'Cognify is a local workspace for documents, whiteboards, tables, a calendar, floating notes, and 14 PDF, video, and image tools. Free, open source, no account, and no built-in AI.',
+      desc: 'Cognify is a local workspace for documents, whiteboards, tables, a calendar, floating notes, and 14 PDF, video, and image tools. Free, no account, and no built-in AI.',
     },
   };
 
