@@ -155,7 +155,7 @@ body.dark .block h2 { color: var(--paper); }
 .kanban { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .kanban > div { min-width: 0; background: #f2ecdf; border-radius: 14px; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
 .kanban h6 { margin: 0 0 2px; font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
-.kanban .c { overflow-wrap: anywhere; background: #fff; border: 2px solid var(--ink); border-radius: 11px; padding: 8px 10px; font-size: 13px; font-weight: 600; }
+.kanban .c { overflow-wrap: anywhere; background: #fff; border: 2px solid var(--ink); border-radius: 4px; padding: 8px 10px; font-size: 13px; font-weight: 600; }
 .kanban .c small { display: block; font-weight: 500; color: var(--muted); }
 
 /* Kalender */
@@ -170,7 +170,7 @@ body.dark .block h2 { color: var(--paper); }
 
 /* Ekstensi */
 .pop { width: 270px; margin: 0 auto; background: #fff; border: 2px solid var(--ink); border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 9px; font-size: 13px; }
-.pop .f { border: 1.5px solid #cfc7b6; border-radius: 10px; padding: 7px 10px; font-weight: 600; }
+.pop .f { border: 1.5px solid #cfc7b6; border-radius: 4px; padding: 7px 10px; font-weight: 600; }
 .pop .f small { display: block; color: var(--muted); font-weight: 500; font-size: 11px; }
 .pop .go { background: var(--accent); border: 2px solid var(--ink); border-radius: 99px; text-align: center; padding: 8px; font-weight: 800; }
 .pop .go.soft { background: #fff; }
@@ -503,3 +503,10 @@ footer { max-width: 1100px; margin: 0 auto; padding: 50px 28px 40px; display: fl
 .get .opt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: 14px 0 4px; }
 .get .opt-grid b { display: block; margin-bottom: 8px; color: #fff; }
 @media (max-width: 560px) { .get .opt-grid { grid-template-columns: 1fr; } }
+
+/* Pengumuman bergabung dengan Nusaforma */
+.news { display: inline-flex; align-items: center; gap: 8px; background: #fff; color: #000; border: 2px solid #000; font-weight: 700; font-size: 14px; padding: 7px 14px 7px 11px; border-radius: 99px; margin-bottom: 20px; text-decoration: none; }
+.join-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; font-size: 18px; }
+.join-list li { display: flex; gap: 10px; align-items: flex-start; }
+.join-list li svg { margin-top: 5px; color: var(--accent); }
+body.dark .join-list { color: rgba(244, 239, 230, .88); }

@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cognify Notch: notch dengan isi untuk Mac dan Windows</title>
+<meta name="description" content="Notch untuk Mac dan Windows: lagu, lirik tersinkron, agenda, timer belajar, catatan, clipboard, dan file di satu panel. Gratis, open source, tanpa akun.">
+<meta name="google-site-verification" content="6rWq79JquXy1sD-ccXmqldNap1JFfBbqlLqWwpPhPLk">
+<link rel="canonical" href="https://cognify.nusaforma.com/notch/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Reinhard Dave">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cognify Notch">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Cognify Notch: notch dengan isi untuk Mac dan Windows">
+<meta property="og:description" content="Lagu, lirik tersinkron, agenda, timer belajar, pengingat minum, daftar tugas, dan tray file di notch MacBook dan layar Windows.">
+<meta property="og:image" content="https://cognify.nusaforma.com/notch/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cognify Notch: notch di layarmu, kini ada isinya">
+<meta property="og:url" content="https://cognify.nusaforma.com/notch/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cognify Notch: notch dengan isi untuk Mac dan Windows">
+<meta name="twitter:description" content="Notch untuk Mac dan Windows: lagu, lirik tersinkron, agenda, timer belajar, catatan, clipboard, dan file di satu panel. Gratis, open source, tanpa akun.">
+<meta name="twitter:image" content="https://cognify.nusaforma.com/notch/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cognify Notch", "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS 13+, Windows 11", "description": "Notch untuk Mac dan Windows: lagu, lirik tersinkron, agenda, timer belajar, catatan, clipboard, dan file di satu panel. Gratis, open source, tanpa akun.", "url": "https://cognify.nusaforma.com/notch/", "image": "https://cognify.nusaforma.com/notch/og.png", "inLanguage": ["id", "en"], "license": "https://www.gnu.org/licenses/agpl-3.0.html", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "downloadUrl": ["https://github.com/reinharddev/cognify-notch/releases/latest", "https://github.com/reinharddev/cognify-notch-windows/releases/latest"], "author": {"@type": "Person", "name": "Reinhard Dave"}, "codeRepository": "https://github.com/reinharddev/cognify-notch"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apakah Cognify Notch gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ya. Cognify Notch gratis, open source, tanpa akun, dan tanpa iklan."}}, {"@type": "Question", "name": "Layarku tidak punya notch. Apakah tetap bisa dipakai?", "acceptedAnswer": {"@type": "Answer", "text": "Bisa. Di Mac tanpa notch, di monitor tambahan, dan di Windows, notch tampil sebagai panel kecil di tengah atas layar. Di Mac, layar yang dipakai bisa dipilih di Pengaturan."}}, {"@type": "Question", "name": "Mengapa lagu yang sedang diputar tidak muncul?", "acceptedAnswer": {"@type": "Answer", "text": "Sejak macOS 15.4, Apple hanya mengizinkan program buatan Apple membaca lagu yang sedang diputar. Cognify Notch memakai cara yang sama dengan Boring Notch agar tetap bisa membacanya. Jika Apple menutup cara ini, bagian lagu disembunyikan dan fitur lain tetap berjalan. Di Windows, lagu dibaca dari kontrol media Windows, jadi Spotify, browser, dan pemutar lain yang muncul di sana ikut terbaca."}}, {"@type": "Question", "name": "Mengapa sebuah lagu tidak memiliki lirik?", "acceptedAnswer": {"@type": "Answer", "text": "Lirik berasal dari LRCLIB, kumpulan lirik gratis yang diisi oleh komunitas. Lagu populer hampir selalu tersedia, tetapi sebagian lagu lokal atau lagu baru mungkin belum ada."}}, {"@type": "Question", "name": "Bagaimana cara memperbarui app?", "acceptedAnswer": {"@type": "Answer", "text": "Otomatis. Versi baru diunduh di latar belakang, lalu dipasang saat notch sedang tidak dipakai, dan app dimulai ulang dalam sekitar satu detik. Jika kamu tertinggal beberapa versi, update langsung menuju versi terbaru. Untuk mematikannya, klik ikon notch di menu bar, lalu matikan Pasang update otomatis. Di Windows juga otomatis: app memeriksa sekali sehari, mengunduh di latar belakang, dan memasangnya saat notch tidak dipakai. Pembaruan otomatis bisa dimatikan di Pengaturan."}}, {"@type": "Question", "name": "Apakah app ini membuat komputer lambat atau boros baterai?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak seharusnya. Saat diam, notch hanya memeriksa posisi kursor bila diperlukan, jadi hampir tidak memakai CPU. Saat musik diputar, equalizer dan lirik memakai sedikit tambahan. Di Windows, mata bisa disembunyikan di Pengaturan, dan pilihan \"ikuti kursor\" sedikit lebih boros daya daripada berkedip biasa."}}, {"@type": "Question", "name": "Bagaimana cara menghentikan atau menghapusnya?", "acceptedAnswer": {"@type": "Answer", "text": "Klik ikon notch di menu bar. Matikan Buka saat Mac dinyalakan agar app tidak berjalan otomatis, atau pilih Keluar. Untuk menghapusnya, seret Cognify Notch dari folder Applications ke Tempat Sampah. Di Windows, klik kanan ikon notch di tray lalu pilih Keluar, dan hapus lewat Pengaturan Windows, Aplikasi."}}, {"@type": "Question", "name": "Apakah ada versi Windows?", "acceptedAnswer": {"@type": "Answer", "text": "Ada, masih berstatus Beta. Cognify Notch untuk Windows 11 punya sebagian besar fitur versi Mac, kecuali seret file ke Tray dan rekam suara. Setelah terpasang, app memperbarui dirinya sendiri."}}, {"@type": "Question", "name": "Mengapa Windows menampilkan peringatan SmartScreen?", "acceptedAnswer": {"@type": "Answer", "text": "Installer Windows belum ditandatangani dengan sertifikat berbayar, jadi Windows memberi peringatan untuk app yang belum dikenal. Klik More info, lalu Run anyway. Kodenya terbuka di GitHub, dan kamu bisa memeriksanya atau membangunnya sendiri."}}, {"@type": "Question", "name": "Di Windows, bagaimana menyembunyikan notch atau mengecilkannya?", "acceptedAnswer": {"@type": "Answer", "text": "Klik kiri ikon Cognify Notch di area ikon tersembunyi taskbar (panah kecil) untuk menyembunyikan atau menampilkan notch. Klik kanan membuka menu: Sembunyikan atau Tampilkan notch, Pengaturan, dan Keluar. Di Pengaturan, slider \"Lebar notch saat tertutup\" mengecilkan pil supaya tidak menutupi tab browser. Panel yang terbuka tidak ikut berubah."}}, {"@type": "Question", "name": "Bisakah dua titik (mata) di notch dimatikan?", "acceptedAnswer": {"@type": "Answer", "text": "Bisa, dan kabar seperti charger, volume, dan unduhan tetap muncul. Di Pengaturan Windows ada saklar \"Tampilkan mata\", dan pilihan gerak mata: Berkedip (bawaan) atau Ikuti kursor. Di Mac, matikan \"Mata saat diam\" di Pengaturan."}}, {"@type": "Question", "name": "Apakah Cognify Notch mengumpulkan data?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak. Tidak ada akun dan tidak ada analitik. Bagian Data di atas dan kebijakan privasi mencantumkan semua fitur yang memakai internet."}}]}</script>
+<meta name="theme-color" content="#f4efe6">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=16">
+<!-- Bahasa dipilih sebelum halaman tampil supaya tidak berkedip dari Indonesia ke Inggris -->
+<script>
+  (() => {
+    let lang = new URLSearchParams(location.search).get('lang');
+    if (!lang) { try { lang = localStorage.getItem('lang'); } catch (e) {} }
+    if (lang !== 'id' && lang !== 'en') lang = (navigator.languages || [navigator.language]).some((l) => /^(id|ms)\b/i.test(l)) ? 'id' : 'en';
+    // Tampilan contoh mengikuti sistem operasi pengunjung: Windows memakai laptop Windows, selain itu Mac.
+    let os = new URLSearchParams(location.search).get('os');
+    if (os !== 'win' && os !== 'mac') { try { os = localStorage.getItem('os'); } catch (e) {} }
+    if (os !== 'win' && os !== 'mac') {
+      const platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
+      os = /^win/i.test(platform) || /Windows NT/i.test(navigator.userAgent) ? 'win' : 'mac';
+    }
+    document.documentElement.dataset.os = os;
+    document.documentElement.lang = lang;
+    // Animasi hanya untuk pengunjung yang tidak menyalakan "Kurangi gerakan".
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+  })();
+</script>
+</head>
+<body>
+
+<!-- Sudut terbalik dipakai ulang oleh notch dan pil navigasi -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ear" viewBox="0 0 10 10"><path d="M0 0H10V10A10 10 0 0 0 0 0Z"/></symbol>
+</svg>
+
+<header class="nav">
+  <a class="nav-pill left" href="#top">
+    <svg class="ear l"><use href="#ear"/></svg>
+    <img src="icon.png" alt="" width="20" height="20"><span>Cognify Notch</span>
+    <svg class="ear r"><use href="#ear"/></svg>
+  </a>
+  <div class="nav-pill right">
+    <svg class="ear l"><use href="#ear"/></svg>
+    <a href="../">Cognify</a>
+    <a href="#fitur" data-t="nav.features">Fitur</a>
+    <a href="#cara" data-t="nav.how">Cara memakai</a>
+    <a href="#ulasan" data-t="nav.reviews">Ulasan</a>
+    <a href="#data" data-t="nav.data">Data</a>
+    <a href="#tanya" data-t="nav.faq">Tanya jawab</a>
+    <button class="lang" id="langBtn" type="button" data-t="lang.btn" data-ta="lang.aria" aria-label="Switch to English">EN</button>
+    <a class="nav-get dl" href="https://github.com/reinharddev/cognify-notch/releases/latest" data-t="nav.get">Unduh</a>
+    <svg class="ear r"><use href="#ear"/></svg>
+  </div>
+</header>
+
+<div id="notch" data-view="idle" aria-label="Pratinjau Cognify Notch" data-ta="notch.aria">
+  <div class="shell">
+    <svg class="ear l"><use href="#ear"/></svg>
+    <svg class="ear r"><use href="#ear"/></svg>
+
+    <div class="v v-idle"><span class="eyes"><i></i><i></i></span></div>
+
+    <div class="v v-music">
+      <span class="side l"><span class="art sm"></span></span>
+      <span class="gap"></span>
+      <span class="side r"><span class="eq"><i></i><i></i><i></i><i></i><i></i></span></span>
+    </div>
+
+    <div class="v v-title">
+      <span class="side l wide"><span class="art sm"></span><span class="marquee"><span data-t="s.songline">Jalan Pulang · Teras Senja</span></span></span>
+      <span class="gap"></span>
+      <span class="side r"><span class="eq"><i></i><i></i><i></i><i></i><i></i></span></span>
+    </div>
+
+    <div class="v v-lyric">
+      <span class="side l"><span class="art sm"></span></span>
+      <span class="gap"></span>
+      <span class="side r wide"><span class="wing-lyric" id="wingLyric"></span></span>
+    </div>
+
+    <div class="v v-hud">
+      <span class="side l"><i data-lucide="volume-2"></i></span>
+      <span class="gap"></span>
+      <span class="side r"><span class="hudbar"><b id="hudLevel"></b></span></span>
+    </div>
+
+    <div class="v v-card">
+      <div class="card-row">
+        <span class="card-icon" id="cardIcon"><i data-lucide="battery-charging"></i></span>
+        <span class="card-text"><b id="cardTitle"></b><small id="cardDetail"></small></span>
+        <span class="card-end" id="cardEnd"></span>
+      </div>
+    </div>
+
+    <div class="v v-open">
+      <div class="head">
+        <b id="pageTitle"></b>
+        <span class="head-r">
+          <span class="wx"><i data-lucide="cloud-sun"></i>29°</span>
+          <svg class="ring" viewBox="0 0 20 20"><circle class="t" cx="10" cy="10" r="7"/><circle class="p" cx="10" cy="10" r="7" pathLength="100" stroke-dasharray="70 100"/></svg>
+          <span id="headClock"></span>
+        </span>
+      </div>
+
+      <div class="pages">
+        <section class="page" data-tab="home">
+          <div class="col">
+            <span class="label">Agenda</span>
+            <ul class="agenda">
+              <li><i class="dot" style="--c:#4c9bff"></i><span data-t="s.ev1"><b>Upacara bendera</b><small>07.00 · Sekolah</small></span></li>
+              <li class="now"><i class="dot" style="--c:#f2a33a"></i><span data-t="s.ev2"><b>Kelas daring Fisika</b><small>10.00 · 5 menit lagi</small></span><button class="pill accent" data-t="s.join">Gabung</button></li>
+              <li><i class="dot" style="--c:#4c9bff"></i><span data-t="s.ev3"><b>Ulangan Biologi</b><small>Besok 08.00</small></span></li>
+            </ul>
+          </div>
+          <div class="col">
+            <span class="label" data-t="s.quick">Catatan cepat</span>
+            <div class="input"><span id="noteText"></span><span class="caret"></span><i data-lucide="mic" class="mic"></i></div>
+            <div class="calc"><span data-t="s.calc">= 3.750.000</span><small data-t="s.calcHint">Tekan Enter untuk menyimpan hasilnya</small></div>
+            <small class="muted" id="noteHint" data-t="s.noteHint">Enter menyimpan ke Catatan</small>
+          </div>
+        </section>
+
+        <section class="page" data-tab="music">
+          <div class="col player">
+            <div class="now-playing">
+              <span class="art lg"></span>
+              <span data-t="s.song"><b>Jalan Pulang</b><small>Teras Senja</small></span>
+            </div>
+            <div class="seek"><span id="seekPos">1.12</span><span class="bar"><b id="seekBar"></b></span><span id="seekEnd">3.40</span></div>
+            <div class="controls">
+              <i data-lucide="shuffle" class="dim"></i>
+              <i data-lucide="skip-back"></i>
+              <button class="play" id="playBtn" aria-label="Putar atau jeda" data-ta="s.play"><i data-lucide="pause"></i></button>
+              <i data-lucide="skip-forward"></i>
+              <i data-lucide="repeat" class="dim"></i>
+            </div>
+            <div class="vol"><i data-lucide="volume-1"></i><span class="bar"><b style="width:60%"></b></span><i data-lucide="airplay"></i></div>
+          </div>
+          <div class="col lyrics" id="lyrics"></div>
+        </section>
+
+        <section class="page" data-tab="timer">
+          <div class="col center">
+            <div class="big-ring">
+              <svg viewBox="0 0 120 120"><circle class="t" cx="60" cy="60" r="54"/><circle class="p" id="pomoRing" cx="60" cy="60" r="54" pathLength="100" stroke-dasharray="62 100"/></svg>
+              <span><b id="pomo">15.32</b><small data-t="s.focus">Fokus</small></span>
+            </div>
+          </div>
+          <div class="col">
+            <span class="label" data-t="s.length">Durasi</span>
+            <div class="chips"><span class="chip on">25/5</span><span class="chip">50/10</span><span class="chip">90/15</span><span class="chip" data-t="s.custom">Atur sendiri</span></div>
+            <div class="row"><button class="pill accent" id="pomoBtn"></button><button class="pill" data-t="s.reset">Ulang</button></div>
+            <span class="label" data-t="s.today">Hari ini</span>
+            <div class="sessions"><i class="on"></i><i class="on"></i><i></i><i></i><small data-t="s.sessions">2 dari 4 sesi</small></div>
+          </div>
+        </section>
+
+        <section class="page" data-tab="clock">
+          <div class="col">
+            <span class="label">Stopwatch</span>
+            <b class="digits" id="stopwatch">00:42.3</b>
+            <div class="row"><button class="pill accent"><i data-lucide="pause"></i><span data-t="s.pause">Jeda</span></button><button class="pill">Lap</button><button class="pill" data-t="s.reset">Ulang</button></div>
+            <small class="muted">Lap 2 &nbsp; 00:31.8<br>Lap 1 &nbsp; 00:14.2</small>
+          </div>
+          <div class="col">
+            <span class="label" data-t="s.countdown">Hitung mundur</span>
+            <div class="chips tight"><span class="chip">1m</span><span class="chip">3m</span><span class="chip">5m</span><span class="chip">10m</span><span class="chip">15m</span><span class="chip">30m</span></div>
+            <div class="row"><button class="pill sq"><i data-lucide="minus"></i></button><b class="mins" data-t="s.min20">20 menit</b><button class="pill sq"><i data-lucide="plus"></i></button><button class="pill accent"><i data-lucide="play"></i><span data-t="s.start">Mulai</span></button></div>
+            <div class="cd">
+              <svg class="ring" viewBox="0 0 20 20"><circle class="t" cx="10" cy="10" r="7"/><circle class="p o" id="cdRing" cx="10" cy="10" r="7" pathLength="100" stroke-dasharray="23 100"/></svg>
+              <span data-t="s.min10">10 menit</span><b id="cd1">07.42</b><i data-lucide="x"></i>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" data-tab="water">
+          <div class="col">
+            <div class="water-total"><b id="waterNow">1,5</b><span>/ 2 L</span></div>
+            <small><span class="muted" data-t="s.today">Hari ini</span> <b id="waterPct">75%</b></small>
+            <span class="bar water"><b id="waterBar" style="width:75%"></b></span>
+            <div class="row"><button class="pill accent" id="drinkBtn"><i data-lucide="droplet"></i><span data-t="s.drink">Minum 250 ml</span></button><button class="pill sq"><i data-lucide="sliders-horizontal"></i></button><button class="pill sq"><i data-lucide="undo-2"></i></button></div>
+            <span class="switch-row"><span class="switch"></span><small class="muted" data-t="s.remind">Ingatkan tiap 60 menit, 8.00 sampai 21.00</small></span>
+          </div>
+          <div class="col chart" id="waterChart"></div>
+        </section>
+
+        <section class="page" data-tab="todo">
+          <div class="col wide">
+            <div class="input"><span class="muted" data-t="s.todoPh">Tugas baru, mis. PR jam 7</span></div>
+            <ul class="todos">
+              <li><button class="check" aria-label="Tandai selesai" data-ta="s.markDone"></button><span data-t="s.todo1">Kerjakan PR matematika</span><small class="due">19.00</small></li>
+              <li class="done"><button class="check" aria-label="Tandai belum selesai" data-ta="s.markUndone"></button><span data-t="s.todo2">Balas pesan grup</span><small class="due" data-t="s.doneLabel">selesai</small></li>
+              <li><button class="check" aria-label="Tandai selesai" data-ta="s.markDone"></button><span data-t="s.todo3">Bawa jas lab</span><small class="due" data-t="s.todo3due">Besok 07.00</small></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="page" data-tab="notes">
+          <div class="col wide">
+            <ul class="list">
+              <li><i data-lucide="file-text"></i><span data-t="s.note1">Kumpulkan tugas biologi besok jam 10</span><small data-t="s.ago1">2 menit lalu</small></li>
+              <li><i data-lucide="mic"></i><span data-t="s.note2">Ide presentasi: mulai dari contoh sehari-hari</span><small data-t="s.ago2">tadi pagi</small></li>
+              <li><i data-lucide="file-text"></i><span data-t="s.note3">Rumus luas lingkaran: L = π × r²</span><small data-t="s.ago3">kemarin</small></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="page" data-tab="clipboard">
+          <div class="col wide">
+            <div class="input"><i data-lucide="search" class="dim"></i><span class="muted" data-t="s.search">Cari</span></div>
+            <ul class="list clip">
+              <li class="pinned"><i data-lucide="link"></i><span>https://meet.google.com/abc-defg-hij</span><button class="pin" aria-label="Sematkan" data-ta="s.pin"><i data-lucide="pin"></i></button></li>
+              <li><i data-lucide="type"></i><span data-t="s.clip2">Bab 4 halaman 88 nomor 1 sampai 10</span><button class="pin" aria-label="Sematkan" data-ta="s.pin"><i data-lucide="pin"></i></button></li>
+              <li><i data-lucide="image"></i><span data-t="s.clip3">Gambar · 1280 × 720</span><button class="pin" aria-label="Sematkan" data-ta="s.pin"><i data-lucide="pin"></i></button></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="page" data-tab="tray">
+          <div class="col wide">
+            <div class="files">
+              <span class="file" data-t="s.file1"><i data-lucide="file-text"></i><b>laporan-biologi.pdf</b><small>2,4 MB</small></span>
+              <span class="file" data-t="s.file2"><i data-lucide="image"></i><b>foto-kelompok.jpg</b><small>3,1 MB</small></span>
+              <span class="file" data-t="s.file3"><i data-lucide="folder"></i><b>Tugas Fisika</b><small>Folder</small></span>
+              <span class="file drop" data-t="s.drop"><i data-lucide="plus"></i><b>Seret file ke sini</b><small>lalu seret keluar kapan saja</small></span>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" data-tab="mirror">
+          <div class="col wide center">
+            <div class="mirror"><i data-lucide="user-round"></i><small data-t="s.mirror">Pratinjau kamera depan. Tidak ada yang direkam.</small></div>
+          </div>
+        </section>
+
+        <section class="page" data-tab="shortcuts">
+          <div class="col wide">
+            <div class="shortcuts">
+              <button><i data-lucide="book-open"></i><span data-t="s.sc1">Mode belajar</span></button>
+              <button><i data-lucide="bell-off"></i><span data-t="s.sc2">Matikan notifikasi</span></button>
+              <button><i data-lucide="graduation-cap"></i><span data-t="s.sc3">Buka Classroom</span></button>
+              <button><i data-lucide="clock"></i><span data-t="s.sc4">Catat jam belajar</span></button>
+              <button><i data-lucide="headphones"></i><span data-t="s.sc5">Putar lo-fi</span></button>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="dots" id="dots" aria-label="Halaman" data-ta="s.pages"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Kursor contoh: memperagakan cara membuka notch bila pengunjung belum mencobanya -->
+<span class="ghost" id="ghost" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3l14 8.2-6.2 1.6-3.3 6.2z"/></svg></span>
+
+<main id="top">
+  <!-- ========== Pembuka ========== -->
+  <section class="hero" data-bg="#f4efe6">
+    <div class="hero-copy">
+      <h1 data-t="hero.title">Notch di layarmu,<br><span class="hl">kini ada isinya.</span></h1>
+      <p class="lead" data-t="hero.lead">Lagu, lirik, agenda, timer belajar, catatan, dan file muncul di notch saat kursor mendekat, lalu menghilang lagi saat kursor menjauh.</p>
+      <div class="cta">
+        <a class="btn primary dl" href="https://github.com/reinharddev/cognify-notch/releases/latest"><i data-lucide="download"></i><span data-t="get.mac">Unduh untuk Mac</span></a>
+        <a class="btn dlw" href="https://github.com/reinharddev/cognify-notch-windows/releases/latest"><i data-lucide="download"></i><span data-t="get.win">Unduh untuk Windows (Beta)</span></a>
+        <a class="btn" href="https://github.com/reinharddev/cognify-notch"><i data-lucide="code-xml"></i><span data-t="get.source">Kode sumber</span></a>
+      </div>
+      <p class="meta"><span class="ver" data-t="get.latest">Versi terbaru</span> · <span data-t="hero.meta">Gratis · macOS 13 atau lebih baru · Windows 11 (Beta)</span></p>
+      <div class="osswitch" role="group" aria-label="Sistem operasi"><span data-t="os.label">Tampilan untuk</span><button type="button" data-os="mac">Mac</button><button type="button" data-os="win">Windows</button></div>
+    </div>
+
+    <div class="laptop" aria-hidden="true">
+      <div class="lid">
+        <div class="display" id="display">
+          <div class="d-menubar">
+            <span class="d-left" data-t="d.menu"><b>Catatan</b><span>Berkas</span><span>Edit</span><span>Tampilan</span></span>
+            <span class="d-right"><i data-lucide="wifi"></i><i data-lucide="battery-medium"></i><span id="displayClock"></span></span>
+          </div>
+          <span class="shape sun"></span>
+          <span class="shape hill a"></span>
+          <span class="shape hill b"></span>
+          <span class="shape hill c"></span>
+          <div class="win note">
+            <div class="win-bar"><i></i><i></i><i></i><b data-t="d.notes">Catatan</b></div>
+            <p class="w-title" data-t="d.noteTitle">Fotosintesis</p>
+            <span class="line" style="width:88%"></span><span class="line" style="width:72%"></span><span class="line" style="width:80%"></span><span class="line" style="width:46%"></span>
+          </div>
+          <div class="win cal">
+            <div class="win-bar"><i></i><i></i><i></i><b data-t="d.cal">Kalender</b></div>
+            <div class="ev" style="--c:#4c9bff" data-t="d.ev1"><b>Upacara</b><small>07.00</small></div>
+            <div class="ev" style="--c:#f2a33a" data-t="d.ev2"><b>Kelas Fisika</b><small>10.00</small></div>
+            <div class="ev" style="--c:#3fb27f" data-t="d.ev3"><b>Les gitar</b><small>16.00</small></div>
+          </div>
+          <div class="d-taskbar"><span class="winstart"><b></b><b></b><b></b><b></b></span><i style="--c:#ff7a59"></i><i style="--c:#4c9bff"></i><i style="--c:#ffd23f"></i><i style="--c:#3fb27f"></i><i style="--c:#8f87ff"></i><span class="tray"><i data-lucide="wifi"></i><i data-lucide="battery-medium"></i><span id="taskClock"></span></span></div>
+          <div class="d-dock"><i style="--c:#ff7a59"></i><i style="--c:#4c9bff"></i><i style="--c:#ffd23f"></i><i style="--c:#3fb27f"></i><i style="--c:#8f87ff"></i><i style="--c:#141414"></i></div>
+        </div>
+      </div>
+      <div class="base"><span></span></div>
+    </div>
+    <p class="try"><span class="hover-only" data-t="hero.tryHover">Arahkan kursor ke notch di layar ini untuk mencobanya.</span><span class="touch-only" data-t="hero.tryTouch">Ketuk notch di layar ini untuk mencobanya.</span></p>
+  </section>
+
+  <!-- ========== Ulasan pengguna ========== -->
+  <section id="ulasan" class="block reviews" aria-labelledby="reviews-title">
+    <h2 id="reviews-title" data-t="reviews.title">Kata mereka</h2>
+    <div class="reviews-grid">
+      <figure class="review-card rv">
+        <blockquote data-t="reviews.yoze">Menurut saya, aplikasi ini sangat efisien dan membantu aktivitas sehari-hari dengan mudah. Ide Cognify Notch juga kreatif dan dipikirkan dengan matang.</blockquote>
+        <p class="rating" data-t="reviews.rating">5 bintang</p>
+        <figcaption>Yoze</figcaption>
+      </figure>
+      <figure class="review-card rv">
+        <blockquote data-t="reviews.jeffray">Cognify Notch sangat bermanfaat. Tampilannya membuat laptop tidak terasa polos, dan fitur-fiturnya membantu aktivitas sehari-hari.</blockquote>
+        <figcaption>Jeffray</figcaption>
+      </figure>
+      <figure class="review-card rv">
+        <blockquote data-t="reviews.alexa">Menurut saya, Cognify Notch sudah bagus banget. Jujur, ini keren banget.</blockquote>
+        <figcaption>Alexa</figcaption>
+      </figure>
+      <figure class="review-card rv">
+        <blockquote data-t="reviews.jaya">Selama memakai Cognify Notch, saya terbantu menyalin banyak hal tanpa kehilangan salinan sebelumnya saat menyalin sesuatu yang baru. Pengingat minum membantu saya mengatur asupan air agar tidak dehidrasi. Ikonnya juga lucu, dengan mata yang bisa berkedip dan tertidur saat tidak digunakan.</blockquote>
+        <figcaption>Jaya</figcaption>
+      </figure>
+      <figure class="review-card rv">
+        <blockquote data-t="reviews.dominick">Enak banget, dan selama saya pakai tidak ada bug sama sekali. Pengaturannya juga detail, jadi mudah disesuaikan. Secara keseluruhan, aman dan mantap.</blockquote>
+        <figcaption>Dominick</figcaption>
+      </figure>
+      <figure class="review-card rv">
+        <blockquote data-t="reviews.lyrics">Menurut saya, aplikasi ini sudah sangat bagus dan semuanya bekerja sesuai fungsinya. Saya suka fitur lirik lagu karena keren. Ke depannya, mungkin bisa ditambah latar belakang yang bisa diatur sendiri, dengan gambar impor atau pilihan warna. Sejauh ini belum ada bug.</blockquote>
+        <figcaption>Raga</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ========== Fitur ========== -->
+  <section id="fitur" class="steps">
+    <header class="steps-head" data-bg="#f4efe6">
+      <h2 data-t="f.title">Dua belas halaman.<br>Satu notch.</h2>
+      <p data-t="f.lead">Gulir perlahan. Notch di atas berubah mengikuti fitur yang sedang kamu baca. Isinya hanya contoh, bukan datamu.</p>
+    </header>
+
+    <article class="step" data-notch="music" data-bg="#ffc9b5">
+      <div class="step-in">
+        <div class="step-main" data-t="f.music"><span class="tag"><i data-lucide="music"></i>Musik</span><h3>Lagu dari aplikasi apa pun.</h3><p>Spotify, Apple Music, YouTube di browser, VLC, dan lainnya. Sampul album tampil di kiri, sedangkan equalizer di kanan bergerak mengikuti suara: batang kiri untuk nada rendah, batang kanan untuk nada tinggi. Di Windows, equalizer mengikuti keras suara.</p></div>
+        <aside class="how" data-t="h.music"><b>Cara memakai</b><ol><li>Putar lagu seperti biasa.</li><li>Arahkan kursor ke notch.</li><li>Putar, jeda, ganti lagu, acak, ulangi, atur volume, atau pilih speaker dan AirPods.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="title" data-bg="#ffc9b5">
+      <div class="step-in">
+        <div class="step-main" data-t="f.title2"><span class="tag"><i data-lucide="text"></i>Judul lagu</span><h3>Judul lagu baru tampil sekilas.</h3><p>Saat lagu berganti, sisi kiri notch melebar untuk menampilkan judulnya. Judul yang panjang bergulir sekali, lalu notch kembali ke ukuran semula.</p></div>
+        <aside class="how" data-t="h.title2"><b>Cara memakai</b><ol><li>Berjalan otomatis tanpa perlu diatur.</li><li>Bisa dimatikan di Pengaturan.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="open:music" data-bg="#c9c4ff">
+      <div class="step-in">
+        <div class="step-main" data-t="f.lyrics"><span class="tag"><i data-lucide="mic-vocal"></i>Lirik</span><h3>Ikut bernyanyi baris demi baris.</h3><p>Halaman Musik menampilkan lirik yang menyala mengikuti lagu. Klik sebuah baris untuk melompat ke bagian itu.</p></div>
+        <aside class="how" data-t="h.lyrics"><b>Cara memakai</b><ol><li>Buka notch.</li><li>Geser dengan dua jari ke halaman Musik.</li><li>Lirik diambil dari LRCLIB, kumpulan lirik gratis yang diisi oleh komunitas.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="lyric" data-bg="#c9c4ff">
+      <div class="step-in">
+        <div class="step-main" data-t="f.wing"><span class="tag"><i data-lucide="captions"></i>Lirik di sisi notch</span><h3>Tanpa membuka apa pun.</h3><p>Baris lirik yang sedang dinyanyikan berjalan di sisi kanan notch, sehingga kamu tetap bisa bekerja.</p></div>
+        <aside class="how" data-t="h.wing"><b>Cara memakai</b><ol><li>Buka Pengaturan.</li><li>Nyalakan Lirik di notch tertutup.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="open:home" data-bg="#a9d8ff">
+      <div class="step-in">
+        <div class="step-main" data-t="f.agenda"><span class="tag"><i data-lucide="calendar"></i>Agenda</span><h3>Acara hari ini dan besok dalam sekali lihat.</h3><p>Acara diambil dari Kalender dan Pengingat terjadwal. Rapat Zoom, Google Meet, Teams, dan Webex mendapat tombol Gabung.</p></div>
+        <aside class="how" data-t="h.agenda"><b>Cara memakai</b><ol><li>Buka notch. Agenda ada di halaman Beranda.</li><li>Izinkan akses Kalender dan Pengingat saat diminta.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="card:meeting" data-bg="#a9d8ff">
+      <div class="step-in">
+        <div class="step-main" data-t="f.meeting"><span class="tag"><i data-lucide="video"></i>Rapat</span><h3>Tidak terlambat masuk kelas daring.</h3><p>Lima menit sebelum rapat dimulai, notch terbuka sendiri dan menampilkan tombol Gabung. Cukup satu klik untuk masuk.</p></div>
+        <aside class="how" data-t="h.meeting"><b>Cara memakai</b><ol><li>Berjalan otomatis untuk acara Kalender yang memiliki tautan rapat.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="open:home-calc" data-bg="#ffe08a">
+      <div class="step-in">
+        <div class="step-main" data-t="f.note"><span class="tag"><i data-lucide="pencil-line"></i>Catatan cepat</span><h3>Tulis, ucapkan, atau hitung.</h3><p>Tulis satu baris, lalu tekan Enter untuk menyimpannya. Di Mac, tombol mikrofon mengubah suara menjadi teks langsung di Mac ini. Ketik <em>1.250.000 * 3</em>, <em>15% dari 200</em>, atau <em>5 km ke mil</em>, dan hasilnya langsung muncul.</p></div>
+        <aside class="how" data-t="h.note"><b>Cara memakai</b><ol><li>Buka notch, lalu langsung mengetik.</li><li>Atau tekan <span class="kbd">⌃⌥N</span> dari aplikasi mana pun.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="open:timer" data-bg="#ffd0a8">
+      <div class="step-in">
+        <div class="step-main" data-t="f.pomo"><span class="tag"><i data-lucide="timer"></i>Pomodoro</span><h3>Fokus dulu, istirahat kemudian.</h3><p>Pilih durasi 25/5, 50/10, 90/15, atau atur sendiri. Sisa waktu tampil di sisi notch, dan notch memberi tahu saat waktunya istirahat.</p></div>
+        <aside class="how" data-t="h.pomo"><b>Cara memakai</b><ol><li>Buka halaman Pomodoro.</li><li>Pilih durasi, lalu klik Mulai.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="open:clock" data-bg="#ffd0a8">
+      <div class="step-in">
+        <div class="step-main" data-t="f.clock"><span class="tag"><i data-lucide="alarm-clock"></i>Stopwatch dan timer</span><h3>Dari memasak mi instan sampai lari pagi.</h3><p>Stopwatch dengan lap, serta beberapa hitung mundur sekaligus. Hitung mundur tetap berjalan walaupun notch ditutup.</p></div>
+        <aside class="how" data-t="h.clock"><b>Cara memakai</b><ol><li>Buka halaman Stopwatch &amp; Timer.</li><li>Pilih 1 sampai 30 menit, atau atur durasinya sendiri.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="open:water" data-bg="#b8ecf2">
+      <div class="step-in">
+        <div class="step-main" data-t="f.water"><span class="tag"><i data-lucide="droplet"></i>Minum</span><h3>Dua liter, sedikit demi sedikit.</h3><p>Atur target harian dan ukuran gelas. Notch mengingatkanmu pada jam aktif dan menampilkan grafik minum per jam.</p></div>
+        <aside class="how" data-t="h.water"><b>Cara memakai</b><ol><li>Klik Minum setiap kali kamu minum.</li><li>Atur target, jam aktif, dan jeda pengingat lewat ikon pengaturan.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="open:todo" data-bg="#bde8d2">
+      <div class="step-in">
+        <div class="step-main" data-t="f.todo"><span class="tag"><i data-lucide="list-checks"></i>Daftar tugas</span><h3>Tulis seperti sedang berbicara.</h3><p>Misalnya "kerjakan PR jam 7" atau "bawa jas lab besok jam 7". Waktunya dikenali otomatis, dan notch mengingatkanmu saat waktunya tiba.</p></div>
+        <aside class="how" data-t="h.todo"><b>Cara memakai</b><ol><li>Ketik tugas di halaman Daftar Tugas.</li><li>Nyalakan sinkron dengan Pengingat jika ingin tugasnya juga muncul di iPhone.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="open:clipboard" data-bg="#e3d9ff">
+      <div class="step-in">
+        <div class="step-main" data-t="f.clip"><span class="tag"><i data-lucide="clipboard-list"></i>Clipboard</span><h3>Yang tadi kamu salin masih ada.</h3><p>Teks, tautan, dan gambar terakhir tersimpan di sini. Sematkan yang sering dipakai, atau cari dengan kata kunci. Isi yang disalin dari pengelola kata sandi tidak disimpan.</p></div>
+        <aside class="how" data-t="h.clip"><b>Cara memakai</b><ol><li>Buka halaman Clipboard.</li><li>Klik sebuah baris untuk menyalinnya lagi.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="open:tray" data-bg="#e3d9ff">
+      <div class="step-in">
+        <div class="step-main" data-t="f.tray"><span class="tag"><i data-lucide="inbox"></i>Tray</span><h3>Tempat singgah untuk file.</h3><p>Taruh file di notch, lalu seret keluar ke chat, email, atau folder lain. File tetap berada di tempat aslinya, sehingga tidak memakan ruang penyimpanan.</p></div>
+        <aside class="how" data-t="h.tray"><b>Cara memakai</b><ol><li>Seret file ke notch.</li><li>Seret keluar, kirim lewat AirDrop, atau ganti namanya.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="open:mirror" data-bg="#ffc2d6">
+      <div class="step-in">
+        <div class="step-main" data-t="f.mirror"><span class="tag"><i data-lucide="scan-face"></i>Cermin</span><h3>Rapikan rambut sebelum kamera menyala.</h3><p>Kamera hanya menyala selama halaman Cermin terbuka, dan tidak ada yang direkam.</p></div>
+        <aside class="how" data-t="h.mirror"><b>Cara memakai</b><ol><li>Buka halaman Cermin.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="open:shortcuts" data-bg="#ffc2d6">
+      <div class="step-in">
+        <div class="step-main" data-t="f.shortcuts"><span class="tag"><i data-lucide="zap"></i>Pintasan</span><h3>Satu klik untuk satu rutinitas.</h3><p>Jalankan Siri Shortcuts favoritmu, misalnya mode belajar, mematikan notifikasi, atau membuka situs kelas.</p></div>
+        <aside class="how" data-t="h.shortcuts"><b>Cara memakai</b><ol><li>Buka halaman Pintasan.</li><li>Daftarnya diambil dari aplikasi Pintasan.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="card:cycle" data-bg="#d5f0a8">
+      <div class="step-in">
+        <div class="step-main" data-t="f.cards"><span class="tag"><i data-lucide="bell"></i>Kabar singkat</span><h3>Komputermu kini lebih komunikatif.</h3><p>Charger dicolokkan, AirPods atau headphone tersambung, unduhan selesai atau gagal, Caps Lock menyala, bahasa keyboard berganti, atau internet terputus. Notch memberi tahu sebentar, lalu kembali diam.</p></div>
+        <aside class="how" data-t="h.cards"><b>Cara memakai</b><ol><li>Berjalan otomatis.</li><li>Setiap jenis kabar bisa dimatikan lewat ikon notch di menu bar.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="hud" data-bg="#d5f0a8">
+      <div class="step-in">
+        <div class="step-main" data-t="f.hud"><span class="tag"><i data-lucide="sun"></i>Volume dan kecerahan</span><h3>Volume dan kecerahan tampil di notch.</h3><p>Saat volume atau kecerahan diubah, tingkatnya tampil rapi di sisi notch.</p></div>
+        <aside class="how" data-t="h.hud"><b>Cara memakai</b><ol><li>Tekan tombol volume atau kecerahan seperti biasa.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="idle" data-bg="#d5f0a8">
+      <div class="step-in">
+        <div class="step-main" data-t="f.tools"><span class="tag"><i data-lucide="wrench"></i>Alat</span><h3>Hal kecil, satu klik.</h3><p>Jaga komputer tetap menyala, salin teks dan pindai QR dari layar, ambil warna, bisukan mikrofon, dan kunci keyboard saat dibersihkan. Notch juga memberi tanda saat mikrofon atau kamera dipakai.</p></div>
+        <aside class="how" data-t="h.tools"><b>Cara memakai</b><ol><li>Buka halaman Tools.</li><li>Tekan alat yang dibutuhkan.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="idle" data-bg="#d5f0a8">
+      <div class="step-in">
+        <div class="step-main" data-t="f.ai"><span class="tag"><i data-lucide="sparkles"></i>Apple Intelligence</span><h3>Opsional, khusus Mac.</h3><p>Usulan pengingat, timer, tugas, dan acara dari kalimat biasa, diproses di Mac. Bawaan mati, butuh macOS 26, Apple silicon, dan Apple Intelligence, serta belum mendukung Bahasa Indonesia. Isi clipboard tidak pernah masuk ke model.</p></div>
+        <aside class="how" data-t="h.ai"><b>Cara memakai</b><ol><li>Nyalakan di Pengaturan.</li><li>Setujui atau tolak tiap usulan.</li></ol></aside>
+      </div>
+    </article>
+
+    <article class="step" data-notch="idle" data-bg="#f4efe6">
+      <div class="step-in">
+        <div class="step-main" data-t="f.idle"><span class="tag"><i data-lucide="eye"></i>Teman kecil</span><h3>Ada yang menemani saat sepi.</h3><p>Sepasang mata kecil muncul saat notch sedang diam, dan mengantuk jika lama ditinggal. Notch juga menyingkir sendiri saat kamu menonton dalam layar penuh.</p></div>
+        <aside class="how" data-t="h.idle"><b>Cara memakai</b><ol><li>Berjalan otomatis.</li><li>Keduanya bisa dimatikan di Pengaturan.</li></ol></aside>
+      </div>
+    </article>
+  </section>
+
+  <!-- ========== Cara memakai ========== -->
+  <section id="cara" class="block" data-bg="#2a2559">
+    <h2 data-t="g.title">Delapan gerakan,<br>mudah diingat.</h2>
+    <div class="gestures">
+      <div style="--c:#c9c4ff"><i data-lucide="mouse-pointer-2"></i><span class="g" data-t="g.1"><b>Arahkan kursor ke notch</b><p>Panel terbuka. Jauhkan kursor untuk menutupnya.</p></span></div>
+      <div style="--c:#ffc9b5"><i data-lucide="move-horizontal"></i><span class="g" data-t="g.2"><b>Geser dengan dua jari</b><p>Satu geseran memindahkan satu halaman. Di halaman Musik, geser untuk mengganti lagu.</p></span></div>
+      <div style="--c:#a9d8ff"><i data-lucide="ellipsis"></i><span class="g" data-t="g.3"><b>Titik di bawah panel</b><p>Arahkan kursor ke titik, dan titik membesar menjadi ikon seperti Dock. Klik untuk langsung berpindah.</p></span></div>
+      <div style="--c:#ffe08a"><span class="kbd">⌃⌥N</span><span class="g" data-t="g.4"><b>Buka dari keyboard</b><p>Kamu bisa langsung mengetik. Tombol panah atau angka 1 sampai 9 memindahkan halaman, dan Esc menutup panel.</p></span></div>
+      <div style="--c:#bde8d2"><i data-lucide="file-up"></i><span class="g" data-t="g.5"><b>Seret file ke notch</b><p>File masuk ke Tray.</p></span></div>
+      <div style="--c:#ffc2d6"><i data-lucide="mouse-pointer-click"></i><span class="g" data-t="g.6"><b>Buka dengan klik</b><p>Lebih suka mengeklik daripada mengarahkan kursor? Nyalakan di Pengaturan.</p></span></div>
+      <div style="--c:#d5f0a8"><i data-lucide="menu"></i><span class="g" data-t="g.7"><b>Ikon di menu bar atau tray</b><p>Nyalakan atau matikan setiap fitur, periksa update, dan keluar dari app. Di Windows, fitur diatur lewat ikon roda gigi di notch.</p></span></div>
+      <div style="--c:#ffd0a8"><span class="kbd">⌘,</span><span class="g" data-t="g.8"><b>Pengaturan</b><p>Ukuran panel, jeda sebelum panel terbuka dan tertutup, urutan halaman, layar, kota untuk cuaca, serta ekspor dan impor data. Pengaturan di Windows lebih ringkas.</p></span></div>
+    </div>
+  </section>
+
+  <!-- ========== Data ========== -->
+  <section id="data" class="block" data-bg="#f4efe6">
+    <h2 data-t="d2.title">Datamu tetap<br>di komputermu.</h2>
+    <p class="lead" data-t="d2.lead">Tidak ada akun, tidak ada analitik, dan tidak ada data yang dikirim ke pembuat app. Hanya tiga fitur yang memakai internet, dan semuanya dijelaskan di bawah ini.</p>
+
+    <h3 class="sub" data-t="d2.net">Yang memakai internet</h3>
+    <div class="net">
+      <div style="--c:#c9c4ff">
+        <i data-lucide="mic-vocal"></i>
+        <b data-t="d2.lyrics">Lirik</b>
+        <dl data-t="d2.lyricsDl"><dt>Dikirim</dt><dd>Judul, artis, album, dan durasi lagu</dd><dt>Ke</dt><dd><a href="https://lrclib.net">LRCLIB</a> (lrclib.net)</dd><dt>Bawaan</dt><dd>Nyala, bisa dimatikan</dd></dl>
+        <div class="flow" aria-hidden="true"><i data-lucide="laptop"></i><span class="track"><b></b></span><i data-lucide="globe"></i></div>
+      </div>
+      <div style="--c:#a9d8ff">
+        <i data-lucide="cloud-sun"></i>
+        <b data-t="d2.weather">Cuaca</b>
+        <dl data-t="d2.weatherDl"><dt>Dikirim</dt><dd>Nama kota pilihanmu dan koordinatnya</dd><dt>Ke</dt><dd><a href="https://open-meteo.com">Open-Meteo</a> (open-meteo.com)</dd><dt>Bawaan</dt><dd>Mati</dd></dl>
+        <div class="flow" aria-hidden="true"><i data-lucide="laptop"></i><span class="track"><b></b></span><i data-lucide="globe"></i></div>
+      </div>
+      <div style="--c:#bde8d2">
+        <i data-lucide="refresh-cw"></i>
+        <b>Update</b>
+        <dl data-t="d2.updateDl"><dt>Dikirim</dt><dd>Tidak ada informasi tentang komputermu. App hanya mengambil daftar versi.</dd><dt>Ke</dt><dd>GitHub</dd><dt>Bawaan</dt><dd>Nyala. Di Mac, pemasangan otomatis bisa dimatikan. Di Windows juga otomatis, dan bisa dimatikan di Pengaturan.</dd></dl>
+        <div class="flow" aria-hidden="true"><i data-lucide="laptop"></i><span class="track"><b></b></span><i data-lucide="globe"></i></div>
+      </div>
+    </div>
+    <p class="note" data-t="d2.policy">Rincian lengkapnya ada di <a href="privasi.html">kebijakan privasi</a>, dan aturan pemakaian di <a href="syarat.html">syarat penggunaan</a>.</p>
+    <p class="note" data-t="d2.winNote">Di Windows, agenda dari kalender ICS juga mengambil tautan yang kamu masukkan sendiri. Bawaannya mati, dan tanpa tautan tidak ada permintaan sama sekali.</p>
+
+    <h3 class="sub" data-t="d2.local">Yang tidak pernah keluar dari komputer</h3>
+    <div class="flow stay" aria-hidden="true"><i data-lucide="laptop"></i><span class="track"><b></b><span class="wall"></span></span><i data-lucide="globe"></i></div>
+    <ul class="local">
+      <li><i data-lucide="calendar"></i><span data-t="d2.l1"><b>Kalender (Mac)</b>Hanya dibaca untuk menampilkan agenda hari ini dan besok.</span></li>
+      <li><i data-lucide="clipboard-list"></i><span data-t="d2.l2"><b>Clipboard</b>Tanpa batas secara bawaan; batas item bisa diatur di Pengaturan. Gambar hanya disimpan selama app berjalan. Isi dari pengelola kata sandi dilewati.</span></li>
+      <li><i data-lucide="notebook-pen"></i><span data-t="d2.l3"><b>Catatan, tugas, minum, dan timer</b>Disimpan di komputer ini. Di Mac, bisa kamu ekspor atau impor sendiri.</span></li>
+      <li><i data-lucide="list-todo"></i><span data-t="d2.l4"><b>Pengingat (Mac)</b>Hanya jika sinkron dinyalakan. Sinkron ke iPhone diatur oleh app Pengingat dan iCloud-mu.</span></li>
+      <li><i data-lucide="mic"></i><span data-t="d2.l5"><b>Mikrofon (Mac)</b>Suara diubah menjadi teks di Mac ini. Hanya teksnya yang disimpan.</span></li>
+      <li><i data-lucide="camera"></i><span data-t="d2.l6"><b>Kamera</b>Hanya untuk Cermin, dan tidak direkam.</span></li>
+      <li><i data-lucide="audio-lines"></i><span data-t="d2.l7"><b>Suara yang diputar</b>Hanya diubah menjadi tinggi batang equalizer di memori.</span></li>
+      <li><i data-lucide="inbox"></i><span data-t="d2.l8"><b>File di tray</b>Notch hanya menyimpan lokasinya. File tetap berada di tempat aslinya.</span></li>
+      <li><i data-lucide="download"></i><span data-t="d2.l9"><b>Unduhan</b>Progresnya dibaca dari folder Downloads dan tidak disimpan.</span></li>
+    </ul>
+
+    <h3 class="sub" data-t="d2.perms">Izin yang diminta</h3>
+    <p class="note" data-t="d2.permsNote">Izin diminta saat sebuah fitur pertama kali dipakai. Jika kamu menolak, hanya fitur itu yang tidak berjalan. Daftar ini untuk macOS. Windows hanya meminta izin kamera, untuk Cermin.</p>
+    <div class="perms">
+      <span data-t="d2.p1"><b>Kalender & Pengingat (Mac)</b>untuk agenda</span>
+      <span data-t="d2.p2"><b>Pengingat</b>untuk sinkron tugas</span>
+      <span data-t="d2.p3"><b>Kamera</b>untuk Cermin</span>
+      <span data-t="d2.p4"><b>Mikrofon dan Pengenalan Ucapan</b>untuk rekam suara</span>
+      <span data-t="d2.p5"><b>Audio dari app lain</b>untuk equalizer</span>
+    </div>
+  </section>
+
+  <!-- ========== Spesifikasi ========== -->
+  <section class="block specs" data-bg="#ffe08a">
+    <div class="facts">
+      <div><b>4 MB</b><span data-t="sp.size">ukuran unduhan di Mac, 12 MB di Windows</span></div>
+      <div><b>13+</b><span data-t="sp.os">macOS Ventura atau lebih baru, atau Windows 11 (Beta)</span></div>
+      <div><b>0</b><span data-t="sp.acc">akun yang perlu dibuat</span></div>
+      <div><b>1</b><span data-t="sp.lang">bahasa antarmuka: Inggris</span></div>
+    </div>
+    <ul class="spec">
+      <li data-t="sp.cpu"><b>Prosesor</b>Apple Silicon dan Intel di Mac. Windows 11 64-bit.</li>
+      <li data-t="sp.nonotch"><b>Layar tanpa notch</b>Tetap bisa dipakai: notch tampil sebagai panel kecil di tengah atas layar. Windows tidak punya notch fisik, jadi di sana notch selalu tampil begitu, di layar utama. Di Mac, monitor tambahan bisa dipilih di Pengaturan.</li>
+      <li data-t="sp.sec"><b>Keamanan</b>Mac: ditandatangani dan dinotarisasi Apple, sehingga app terbuka tanpa peringatan. Windows: belum ditandatangani, jadi muncul peringatan SmartScreen.</li>
+      <li data-t="sp.upd"><b>Update</b>Mac: otomatis lewat Sparkle, dan dipasang saat notch tidak dipakai. Windows: otomatis juga, dipasang saat notch tidak dipakai.</li>
+      <li data-t="sp.win"><b>Windows (Beta)</b>Baru dicoba di satu laptop Windows 11. Seret file ke Tray dan rekam suara belum ada di Windows.</li>
+      <li data-t="sp.winx"><b>Khusus Windows</b>Pengaturan ada di jendela sendiri (tombol gigi di notch atau menu ikon tray). Slider lebar notch saat tertutup, saklar dan gerak mata, serta sembunyikan atau tampilkan notch dari ikon tray. Kartu kabar, HUD volume dan kecerahan, dan Pomodoro disusun sama dengan versi Mac.</li>
+      <li data-t="sp.lic"><b>Lisensi</b>AGPL-3.0. Kode sumbernya terbuka di GitHub.</li>
+    </ul>
+  </section>
+
+  <!-- ========== Cognify (aplikasi utama, sedang dikerjakan) ========== -->
+  <section id="cognify" class="block wip" data-bg="#eae4ff">
+    <span class="wip-tag" data-t="w.tag">Sedang dikerjakan</span>
+    <h2 data-t="w.title">Cognify,<br>ruang catatan utamanya.</h2>
+    <p class="lead" data-t="w.lead">Aplikasi desktop untuk dokumen, papan, dan kalender dalam satu tempat, untuk pelajar dan umum. Gratis, tanpa akun, dan datanya tersimpan di komputermu. Belum bisa diunduh.</p>
+    <ul class="local">
+      <li><i data-lucide="file-text"></i><span data-t="w.l1"><b>Dokumen dan papan</b>Halaman bersarang, pencarian cepat, dan papan gambar.</span></li>
+      <li><i data-lucide="calendar"></i><span data-t="w.l2"><b>Kalender</b>Acara, pengulangan, pengingat, dan langganan ICS.</span></li>
+      <li><i data-lucide="plug"></i><span data-t="w.l3"><b>Terhubung ke Cognify Notch</b>Satu tombol untuk menampilkan data Notch di Cognify. Opsional.</span></li>
+    </ul>
+    <p class="note" data-t="w.note">Fitur dan tampilannya masih bisa berubah. Tabel, versi Windows, dan beberapa hal lain belum selesai.</p>
+  </section>
+
+  <!-- ========== Tanya jawab ========== -->
+  <section id="tanya" class="block" data-bg="#f4efe6">
+    <h2 data-t="q.title">Tanya jawab</h2>
+    <div class="faq">
+      <details data-t="q.1"><summary>Apakah Cognify Notch gratis?</summary><p>Ya. Cognify Notch gratis, open source, tanpa akun, dan tanpa iklan.</p></details>
+      <details data-t="q.2"><summary>Layarku tidak punya notch. Apakah tetap bisa dipakai?</summary><p>Bisa. Di Mac tanpa notch, di monitor tambahan, dan di Windows, notch tampil sebagai panel kecil di tengah atas layar. Di Mac, layar yang dipakai bisa dipilih di Pengaturan.</p></details>
+      <details data-t="q.3"><summary>Mengapa lagu yang sedang diputar tidak muncul?</summary><p>Sejak macOS 15.4, Apple hanya mengizinkan program buatan Apple membaca lagu yang sedang diputar. Cognify Notch memakai cara yang sama dengan Boring Notch agar tetap bisa membacanya. Jika Apple menutup cara ini, bagian lagu disembunyikan dan fitur lain tetap berjalan. Di Windows, lagu dibaca dari kontrol media Windows, jadi Spotify, browser, dan pemutar lain yang muncul di sana ikut terbaca.</p></details>
+      <details data-t="q.4"><summary>Mengapa sebuah lagu tidak memiliki lirik?</summary><p>Lirik berasal dari LRCLIB, kumpulan lirik gratis yang diisi oleh komunitas. Lagu populer hampir selalu tersedia, tetapi sebagian lagu lokal atau lagu baru mungkin belum ada.</p></details>
+      <details data-t="q.5"><summary>Bagaimana cara memperbarui app?</summary><p>Otomatis. Versi baru diunduh di latar belakang, lalu dipasang saat notch sedang tidak dipakai, dan app dimulai ulang dalam sekitar satu detik. Jika kamu tertinggal beberapa versi, update langsung menuju versi terbaru. Untuk mematikannya, klik ikon notch di menu bar, lalu matikan Pasang update otomatis. Di Windows juga otomatis: app memeriksa sekali sehari, mengunduh di latar belakang, dan memasangnya saat notch tidak dipakai. Pembaruan otomatis bisa dimatikan di Pengaturan.</p></details>
+      <details data-t="q.6"><summary>Apakah app ini membuat komputer lambat atau boros baterai?</summary><p>Tidak seharusnya. Saat diam, notch hanya memeriksa posisi kursor bila diperlukan, jadi hampir tidak memakai CPU. Saat musik diputar, equalizer dan lirik memakai sedikit tambahan. Di Windows, mata bisa disembunyikan di Pengaturan, dan pilihan "ikuti kursor" sedikit lebih boros daya daripada berkedip biasa.</p></details>
+      <details data-t="q.7"><summary>Bagaimana cara menghentikan atau menghapusnya?</summary><p>Klik ikon notch di menu bar. Matikan Buka saat Mac dinyalakan agar app tidak berjalan otomatis, atau pilih Keluar. Untuk menghapusnya, seret Cognify Notch dari folder Applications ke Tempat Sampah. Di Windows, klik kanan ikon notch di tray lalu pilih Keluar, dan hapus lewat Pengaturan Windows, Aplikasi.</p></details>
+      <details data-t="q.9"><summary>Apakah ada versi Windows?</summary><p>Ada, masih berstatus Beta. Cognify Notch untuk Windows 11 punya sebagian besar fitur versi Mac, kecuali seret file ke Tray dan rekam suara. Setelah terpasang, app memperbarui dirinya sendiri.</p></details>
+      <details data-t="q.10"><summary>Mengapa Windows menampilkan peringatan SmartScreen?</summary><p>Installer Windows belum ditandatangani dengan sertifikat berbayar, jadi Windows memberi peringatan untuk app yang belum dikenal. Klik More info, lalu Run anyway. Kodenya terbuka di GitHub, dan kamu bisa memeriksanya atau membangunnya sendiri.</p></details>
+      <details data-t="q.11"><summary>Di Windows, bagaimana menyembunyikan notch atau mengecilkannya?</summary><p>Klik kiri ikon Cognify Notch di area ikon tersembunyi taskbar (panah kecil) untuk menyembunyikan atau menampilkan notch. Klik kanan membuka menu: Sembunyikan atau Tampilkan notch, Pengaturan, dan Keluar. Di Pengaturan, slider "Lebar notch saat tertutup" mengecilkan pil supaya tidak menutupi tab browser. Panel yang terbuka tidak ikut berubah.</p></details>
+      <details data-t="q.12"><summary>Bisakah dua titik (mata) di notch dimatikan?</summary><p>Bisa, dan kabar seperti charger, volume, dan unduhan tetap muncul. Di Pengaturan Windows ada saklar "Tampilkan mata", dan pilihan gerak mata: Berkedip (bawaan) atau Ikuti kursor. Di Mac, matikan "Mata saat diam" di Pengaturan.</p></details>
+      <details data-t="q.8"><summary>Apakah Cognify Notch mengumpulkan data?</summary><p>Tidak. Tidak ada akun dan tidak ada analitik. Bagian <a href="#data">Data</a> di atas dan <a href="privasi.html">kebijakan privasi</a> mencantumkan semua fitur yang memakai internet.</p></details>
+    </div>
+  </section>
+
+  <!-- ========== Unduh: blok berbentuk notch terbuka ========== -->
+  <section id="unduh" class="get-wrap" data-bg="#c9c4ff">
+    <div class="get-notch">
+      <svg class="ear l"><use href="#ear"/></svg>
+      <svg class="ear r"><use href="#ear"/></svg>
+      <img src="icon.png" alt="" width="84" height="84">
+      <h2 data-t="get.title">Coba sekarang.</h2>
+      <p data-t="get.steps">Mac: buka file DMG, seret app ke folder Applications, lalu arahkan kursor ke notch. Windows: jalankan file Setup, lalu arahkan kursor ke bagian atas layar.</p>
+      <a class="btn accent dl" href="https://github.com/reinharddev/cognify-notch/releases/latest"><i data-lucide="download"></i><span data-t="get.mac">Unduh untuk Mac</span></a>
+      <a class="btn dlw" href="https://github.com/reinharddev/cognify-notch-windows/releases/latest"><i data-lucide="download"></i><span data-t="get.win">Unduh untuk Windows (Beta)</span></a>
+      <p class="meta"><span class="ver" data-t="get.latest">Versi terbaru</span> · <span data-t="get.os">macOS 13 atau lebih baru · Windows 11 (Beta)</span></p>
+      <div class="changes" id="changes" hidden>
+        <b class="changes-title" data-t="get.new">Yang baru di Mac</b>
+        <small class="changes-note" data-t="get.newNote"></small>
+        <div id="changeList"></div>
+        <a href="https://github.com/reinharddev/cognify-notch/releases" data-t="get.all">Semua catatan rilis</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer data-bg="#c9c4ff">
+  <span><a href="../">Cognify</a> · Notch · <a href="https://nusaforma.com">Nusaforma Technologies</a> · <a href="https://github.com/reinharddev/cognify-notch">GitHub</a> · <a href="https://github.com/reinharddev/cognify-notch/blob/main/LICENSE">AGPL-3.0</a> · <a href="privasi.html" data-t="foot.priv">Kebijakan privasi</a> · <a href="syarat.html" data-t="foot.terms">Syarat penggunaan</a></span>
+  <span data-t="foot">Isi notch di halaman ini hanya contoh. Mac dan MacBook adalah merek dagang Apple Inc. Windows adalah merek dagang Microsoft Corporation.</span>
+</footer>
+
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script src="i18n.js?v=13"></script>
+<script src="app.js?v=11"></script>
+<script src="motion.js?v=12"></script>
+</body>
+</html>

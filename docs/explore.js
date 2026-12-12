@@ -132,7 +132,7 @@
       let h = '';
       if (f.g !== g) { g = f.g; h = `<h6>${esc(tr(...groups[g]))}</h6>`; }
       return `${h}<button type="button" data-k="${f.k}" style="--c:var(${f.c});--s:var(${soft[f.c]})">${ic(f.icon)}<span>${esc(tr(...f.n))}</span>${ic('circle-check', 16).replace('<i ', '<i class="done-dot" ')}</button>`;
-    }).join('') + `<span class="grow"></span><a href="https://reinharddev.github.io/cognify-notch/" style="--c:var(--notch)">${ic('panel-top')}<span>Cognify Notch</span>${ic('arrow-up-right', 14)}</a>`;
+    }).join('') + `<span class="grow"></span><a href="notch/" style="--c:var(--notch)">${ic('panel-top')}<span>Cognify Notch</span>${ic('arrow-up-right', 14)}</a>`;
     refreshIcons();
     markSide();
   }
